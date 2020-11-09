@@ -4,8 +4,9 @@ The application opens a new window which prompts the user to choose a multiple b
 
 ## Environment
 
-Project implementation is done using Python 3. Tkinter and ttkthemes libraries are used for GUI. 
-For various functionalities in the GUI, earthpy and rasterio libraries are used.
+* Language: python3
+* GUI framework: tkinter (+ttkthemes for themes)
+* Other libraries used: rasterio, earthpy
 
 ## Design
 
