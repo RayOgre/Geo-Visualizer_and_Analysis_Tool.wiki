@@ -15,4 +15,8 @@ With "Show Image" button user can view and save the rgb image file for the selec
 Alternatively, user can decide to perform various process operations on multiple image files. For this "Process" button is provided in which user can perform following operation.
 * User can select multiple scene files using "Select Scene" button.
 * After selecting all scenes user can click "Create Mosaic" button to view mosaic of images selected.
-* We can clip selected portion from mosaic image using "Clip" button.
+
+And, user can also perform clip using "clip mosaic" button. To perform this,
+* user can select mosaic image using "select mosaic" button.
+* user can select Shapefile using "select shape" button.
+* after selecting image and shape click on "clip mosaic" button to clip the image.
