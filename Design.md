@@ -5,7 +5,7 @@ The application opens a new window which prompts the user to choose a multiple b
 ## Environment
 
 Project implementation is done using Python 3. Tkinter and ttkthemes libraries are used for GUI. 
-For various functionalities in the GUI, earthpy and rasperio libraries are used.
+For various functionalities in the GUI, earthpy and rasterio libraries are used.
 
 ## Design
 
