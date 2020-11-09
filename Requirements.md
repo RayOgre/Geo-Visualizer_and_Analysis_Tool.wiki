@@ -1,1 +1,8 @@
 # Requirements
+Visualize Geospatial images and perform analytical operations on them.
+Basic requirements are:
+* A GUI to Take Red, Green and Blue image bands as input and plot RGB image.
+* The GUI should perform Mosaic and Clip operations on multiple images.
+* It should also be able to calculate certain predefined and custom indices and make band images according to them.
+* It should also perform statistical analysis (Plotting histogram, Calculating statistical measures like mean etc.).
+* It should also provide GUI interface for clustering algorithms.
