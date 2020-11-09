@@ -1,4 +1,4 @@
-# Welcome to the GPS-Data-Analysis wiki!
+# Welcome to the Geo-Visualizer_and_Analysis_Tool wiki!
 * [Requirements](https://github.com/fixingSegmentation/Geo-Visualizer_and_Analysis_Tool/wiki/Requirements)
 * [Design](https://github.com/fixingSegmentation/Geo-Visualizer_and_Analysis_Tool/wiki/Design)
 
