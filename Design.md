@@ -29,4 +29,4 @@ Output : 1 tif file (mosaic)
 
 * Use _Select scene_ button to add a new file into mosaic. The user can repeat this to add any number of files. 
 * Select required mosaicing option from the dropdown - first/last/min/max
-* Use _CREATE MOSAIC_ button to create the mosaic from the scenes already added, using the selected option.
+* Use _CREATE MOSAIC_ button to create the mosaic from the scenes already added, using the selected option. This mosaic will be visible in the window. 
