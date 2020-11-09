@@ -2,12 +2,12 @@
 
 The application opens a new window which prompts the user to choose a multiple band files for visualising and analysing purposes.
 
-##Environment
+## Environment
 
 Project implementation is done using Python 3. Tkinter and ttkthemes libraries are used for GUI. 
 For various functionalities in the GUI, earthpy and rasperio libraries are used.
 
-##Design
+## Design
 
 There are three buttons provided for red, green and blue bandfiles. On clicking these buttons a frame opens and user can select different band combinations for RGB colour scheme.
 With "Show Image" button user can view and save the rgb image file for the selected bands.
