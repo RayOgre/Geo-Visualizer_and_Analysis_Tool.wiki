@@ -19,7 +19,7 @@ Input : 3 _tif files_ (red, green, blue)<br>
 Output : 1 tif file 
 
 * There are three buttons to input red, green and blue band files.
-* _Show Image_ button to view the scene for RGB input. This automatically saves the scene(tif file) in the working directory. 
+* _Show Image_ button to view the scene for RGB input. This automatically saves the scene(tif file) in the working directory. This saved file can be used for further processing like mosaic. 
 
 <b>Process</b>
 The process tab allows to create mosaic from multiple scenes.
