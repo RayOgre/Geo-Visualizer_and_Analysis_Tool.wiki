@@ -15,12 +15,16 @@ The window has 2 tabs : Input and Process
 The input tab allows to input RGB bands and get the output scene. Each time the user select the input tab, he can select new band files. 
 
 Input : 3 _tif files_ (red, green, blue)<br>
-Output : A single tif file 
+Output : 1 tif file 
 
 * There are three buttons to input red, green and blue band files.
 * _Show Image_ button to view the scene for RGB input. This automatically saves the scene(tif file) in the working directory. 
 
 <b>Process</b>
+The process tab allows to create mosaic from multiple scenes.
+
+Input : multiple _tif files_ (scenes)<br>
+Output : 1 tif file (mosaic)
 
 * User can select multiple scene files using "Select Scene" button.
 * After selecting all scenes user can click "Create Mosaic" button to view mosaic of images selected.
