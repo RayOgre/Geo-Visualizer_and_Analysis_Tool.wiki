@@ -1,6 +1,6 @@
 # Design Document
 
-The application opens a new window which prompts the user to choose a multiple band files for visualising and analysing purposes.
+The application helps the user create RGB scene and mosaic from satellite imagery data. 
 
 ## Environment
 
