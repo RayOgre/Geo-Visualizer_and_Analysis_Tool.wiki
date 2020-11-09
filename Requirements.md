@@ -1,4 +1,4 @@
-# Requirements
+# Requirements Specifications
 Visualize Geospatial images and perform analytical operations on them.<br/>
 Basic requirements are:
 * A GUI to choose Red, Green and Blue image band files using Red, Green and Blue buttons as input and plot RGB image.
