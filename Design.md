@@ -26,10 +26,5 @@ The process tab allows to create mosaic from multiple scenes.
 Input : multiple _tif files_ (scenes)<br>
 Output : 1 tif file (mosaic)
 
-* User can select multiple scene files using "Select Scene" button.
-* After selecting all scenes user can click "Create Mosaic" button to view mosaic of images selected.
-
-And, user can also perform clip using "clip mosaic" button. To perform this,
-* user can select mosaic image using "select mosaic" button.
-* user can select Shapefile using "select shape" button.
-* after selecting image and shape click on "clip mosaic" button to clip the image.
+* Use _Select scene_ button to add a new file into mosaic. The user can repeat this to add any number of files. 
+* Use _CREATE MOSAIC_ button to create a mosaic. 
