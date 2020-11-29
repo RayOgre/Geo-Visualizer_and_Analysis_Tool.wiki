@@ -6,13 +6,13 @@ The application helps the user create RGB scene and mosaic from satellite imager
 
 * Language: python3
 * GUI framework: tkinter (+ttkthemes for themes)
-* Other libraries used: rasterio, earthpy
+* Other libraries used: rasterio, earthpy, gdal.
 
 ## Design
 
 The window has 4 tabs : Create RGB image, Mosaic & Histogram, Compute Indices, Classification and Clip Mosaic
 
-<b> Create RGB image </b>
+### <b> Create RGB image </b>
 The input tab allows to input RGB bands and get the output scene. Each time the user select the input tab, he can select new band files. 
 
 Input : 3 _tif files_ (red, green, blue)<br>
@@ -21,9 +21,10 @@ Output : 1 tif file
 * There are three buttons to input red, green and blue band files.
 * _Show Image_ button to view the scene for RGB input. This automatically saves the scene(tif file) in the working directory. This saved file can be used for further processing like mosaic. 
 
-<b>Mosaic & Histogram</b>
-The process tab allows to create mosaic from multiple scenes.
+### <b>Mosaic & Histogram</b><br>
+This tab allows to create mosaic from multiple scenes and to create histogram for all selected bands for pixels values.
 
+#### <br><b>Mosaic : </b>
 Input : multiple _tif files_ (scenes)<br>
 Output : 1 tif file (mosaic)
 
@@ -31,7 +32,11 @@ Output : 1 tif file (mosaic)
 * Select required mosaicing option from the dropdown - first/last/min/max
 * Use _CREATE MOSAIC_ button to create the mosaic from the scenes already added, using the selected option. This mosaic will be visible in the window.
 
-<b>Clip Mosaic</b>
+#### <br><b>Histogram : </b>
+* select _select histogram_ button multiple times to select all bands to create histogram for each bands.
+* select _View Histogram_ button to see the histogram for pixel values for each band. 
+
+### <b>Clip Mosaic</b>
 The Clip Mosaic tab allows to clip the mosaic image.
 
 Input : mosaic_tif file <br>
