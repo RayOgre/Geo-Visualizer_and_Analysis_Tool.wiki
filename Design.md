@@ -39,4 +39,6 @@ Output : 1 tif file (mosaic)
 
 * Use _Select mosaic_ button to add a new mosaic file.
 * select _Show Image_ to see selected mosaic image.
-* Use _xmin/ymin/xmax/ymax_ entries for bounding box coordinates which will work as 
+* Use _xmin/ymin/xmax/ymax_ entries for bounding box coordinates which will work as Shapefile.
+* Use _Clip Mosaic_ button to clip the mosaic images
+* Use _Show Clipped Image_ button to see the clipped image.
