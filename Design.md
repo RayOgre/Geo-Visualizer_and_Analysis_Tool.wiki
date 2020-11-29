@@ -32,8 +32,14 @@ Output : 1 tif file (mosaic)
 * Use _CREATE MOSAIC_ button to create the mosaic from the scenes already added, using the selected option. This mosaic will be visible in the window.
 
 #### <b>Histogram : </b>
-* select _select histogram_ button multiple times to select all bands to create histogram for each bands.
+* select _select histogram_ button multiple times to select all bands for histogram..
 * select _View Histogram_ button to see the histogram for pixel values for each band. 
+
+### <b>Classification</b>
+This tab classify the mosaic image using Kmeans segmentation.<br>
+* _Enter number of cluster_ to select number of colours into which an image will be segmented using Kmeans.
+* select _Choose Image_ to select any mosaic image for Kmeans segmentation.
+* select _Create Segmentation_ to create an image segmented into entered number of clusters using Kmeans.
 
 ### <b>Clip Mosaic</b>
 The Clip Mosaic tab allows to clip the mosaic image.
