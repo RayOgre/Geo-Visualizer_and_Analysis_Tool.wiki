@@ -20,7 +20,7 @@ Output : 1 tif file
 
 * There are three buttons to input red, green and blue band files.
 * _Show Image_ button to view the scene for RGB input. This automatically saves the scene(tif file) in the working directory. This saved file can be used for further processing like mosaic. 
-c### <b>Mosaic & Histogram</b><br>
+### <b>Mosaic & Histogram</b><br>
 This tab allows to create mosaic from multiple scenes and to create histogram for all selected bands for pixels values.
 #### <b>Mosaic : </b>
 Input : multiple _tif files_ (scenes)<br>
