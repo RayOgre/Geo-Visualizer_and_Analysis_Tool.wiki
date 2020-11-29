@@ -1,3 +1,11 @@
+# Table of Contents
+1. Introduction
+2. Need and Purpose
+3. Description
+4. Features and Functions
+   <br>4.1 Features
+   <br>4.2 Functions
+5. Operating Environment
 ## 1 Introduction
 The application helps the user to create RGB scene and mosaic from satellite imagery data.
 
@@ -6,7 +14,7 @@ There are various types of software available to perform various types of image 
 This GUI software includes only the common and general basis image processing functionalities to work fast with less space.
 
 ## 3 Description
-GPS data analysis software can create RGB scene from three different bands (corresponding  to satellite imagery data) together and handles the general mosaic operations efficiently to perform statistical operations on the RGB scene.
+GPS data analysis software can create RGB scene from three different bands (corresponding  to satellite imagery data) together and handles the general mosaic operations efficiently to perform statistical operations on the RGB scene like, Histogram, ndvi, clipping, etc.
 
 ## 4 Feature and functions
 ### 4.1 Features
@@ -32,7 +40,7 @@ Output : 1 tif file (mosaic)
 <br> 
 Corresponding to each tab, new window gets open after deleting the current working window.
 
-## 4.3 Operating Environment
+## 5 Operating Environment
 This software can run on any PC supporting python3 with all the required libraries. Libraries required to run this software are updated in _README.md_ .
 
 ## 
