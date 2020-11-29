@@ -40,7 +40,9 @@ Output : 1 tif file (mosaic)
 <br> 
 Corresponding to each tab, new window gets open after deleting the current working window.
 
-## 5 Operating Environment
-This software can run on any PC supporting python3 with all the required libraries. Libraries required to run this software are updated in _README.md_ .
-
-## 
+## 5 Working and Operating Environment
+This software can be operated on any PC supporting python3 with all the required libraries. Libraries required to run this software are updated in _README.md_ .<br>
+* Working Environment
+> Language: python3<br>
+> GUI framework: tkinter (+ttkthemes for themes)<br>
+> Other libraries used: rasterio, earthpy, gdal.<br>
