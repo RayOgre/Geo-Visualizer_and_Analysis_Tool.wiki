@@ -22,7 +22,15 @@ There are three buttons to input red, green and blue band files.
 * Mosaic & Histogram
 * Compute Indices
 * Classification
-* Clip Mosaic <br> 
+* Clip Mosaic :The Clip Mosaic tab allows to clip the mosaic image.<br>
+Input : mosaic_tif file <br>
+Output : 1 tif file (mosaic)
+> Use _Select mosaic_ button to add a new mosaic file.<br>
+> select _Show Image_ to see selected mosaic image.<br>
+> Use _xmin/ymin/xmax/ymax_ entries for bounding box coordinates which will work as Shapefile.<br>
+> Use _Clip Mosaic_ button to clip the mosaic images.<br>
+> Use _Show Clipped Image_ button to see the clipped image.<br>
+<br> 
 Corresponding to each tab, new window gets open after deleting the current working window.
 
 ## 4.3 Operating Environment
