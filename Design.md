@@ -32,7 +32,7 @@ Output : 1 tif file (mosaic)
 * Use _CREATE MOSAIC_ button to create the mosaic from the scenes already added, using the selected option. This mosaic will be visible in the window.
 
 <b>Clipping</b>
-The process tab allows to clip the mosaic image.
+The Clip Mosaic tab allows to clip the mosaic image.
 
 Input : mosaic_tif file <br>
 Output : 1 tif file (mosaic)
