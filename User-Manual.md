@@ -16,24 +16,23 @@ This software can be used by any interested user to perform statistical operatio
 The front desk module handles various tabs: 
 * Create RGB image : this tab allows to input RGB bands and get the output scene. Each time the user select this tab, he can select new band files. <br> Input : 3 _tif files_ (red, green, blue)<br>
 Output : 1 tif file 
-There are three buttons to input red, green and blue band files.
-
-* _Show Image_ button to view the scene for RGB input. This automatically saves the scene(tif file) in the working directory. This saved file can be used for further processing like mosaic. 
+There are three buttons to input red, green and blue band files.<br>
+_Show Image_ button to view the scene for RGB input. This automatically saves the scene(tif file) in the working directory. This saved file can be used for further processing like mosaic. 
 * Mosaic & Histogram
 * Compute Indices
 * Classification
 * Clip Mosaic :The Clip Mosaic tab allows to clip the mosaic image.<br>
 Input : mosaic_tif file <br>
 Output : 1 tif file (mosaic)
-> Use _Select mosaic_ button to add a new mosaic file.<br>
-> select _Show Image_ to see selected mosaic image.<br>
-> Use _xmin/ymin/xmax/ymax_ entries for bounding box coordinates which will work as Shapefile.<br>
-> Use _Clip Mosaic_ button to clip the mosaic images.<br>
-> Use _Show Clipped Image_ button to see the clipped image.<br>
+> 1. Use _Select mosaic_ button to add a new mosaic file.<br>
+> 2. select _Show Image_ to see selected mosaic image.<br>
+> 3. Use _xmin/ymin/xmax/ymax_ entries for bounding box coordinates which will work as Shapefile.<br>
+> 4. Use _Clip Mosaic_ button to clip the mosaic images.<br>
+> 5. Use _Show Clipped Image_ button to see the clipped image.<br>
 <br> 
 Corresponding to each tab, new window gets open after deleting the current working window.
 
 ## 4.3 Operating Environment
-This software can run on any PC supporting python3 with all the required libraries. Libraries required to run this software are updated in _READ.me_ .
+This software can run on any PC supporting python3 with all the required libraries. Libraries required to run this software are updated in _README.md_ .
 
 ## 
