@@ -42,6 +42,12 @@ Output : 1 tif file (mosaic)
 > 2. select _View Histogram_ button to see the histogram for pixel values for each band. 
 
 * <b>Compute Indices</b>
+This tab computes indices for multiples selected bands, such as NIR, R,G,B bands.
+> 1. select first 4 buttons to select appropriate bands as per buttons.<br>
+> 2. Enter the NDVI formula in _Enter formula_ entry to compute indices.<br>
+> 3. Enter name of Image in _Enter output file_.<br>
+> 4. Click on _NDVI_ to see ndvi of a Image.<br>
+> 5. Clicking on _Compute Index from Formula_ will create the new NDVI image as per the entered NVDI _enter formula_.
 
 * <b>Classification</b>
 This tab classify the mosaic image using Kmeans segmentation.<br>
