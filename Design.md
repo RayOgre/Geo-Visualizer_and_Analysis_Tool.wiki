@@ -23,8 +23,7 @@ Output : 1 tif file
 
 ### <b>Mosaic & Histogram</b><br>
 This tab allows to create mosaic from multiple scenes and to create histogram for all selected bands for pixels values.
-
-#### <br><b>Mosaic : </b>
+#### <b>Mosaic : </b>
 Input : multiple _tif files_ (scenes)<br>
 Output : 1 tif file (mosaic)
 
@@ -32,7 +31,7 @@ Output : 1 tif file (mosaic)
 * Select required mosaicing option from the dropdown - first/last/min/max
 * Use _CREATE MOSAIC_ button to create the mosaic from the scenes already added, using the selected option. This mosaic will be visible in the window.
 
-#### <br><b>Histogram : </b>
+#### <b>Histogram : </b>
 * select _select histogram_ button multiple times to select all bands to create histogram for each bands.
 * select _View Histogram_ button to see the histogram for pixel values for each band. 
 
