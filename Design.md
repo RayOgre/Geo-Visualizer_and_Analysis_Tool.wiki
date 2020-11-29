@@ -29,4 +29,14 @@ Output : 1 tif file (mosaic)
 
 * Use _Select scene_ button to add a new file into mosaic. The user can repeat this to add any number of files. 
 * Select required mosaicing option from the dropdown - first/last/min/max
-* Use _CREATE MOSAIC_ button to create the mosaic from the scenes already added, using the selected option. This mosaic will be visible in the window. 
+* Use _CREATE MOSAIC_ button to create the mosaic from the scenes already added, using the selected option. This mosaic will be visible in the window.
+
+<b>Clipping</b>
+The process tab allows to clip the mosaic image.
+
+Input : mosaic_tif file <br>
+Output : 1 tif file (mosaic)
+
+* Use _Select mosaic_ button to add a new mosaic file.
+* select _Show Image_ to see selected mosaic image.
+* Use _xmin/ymin/xmax/ymax_ entries for bounding box coordinates which will work as 
