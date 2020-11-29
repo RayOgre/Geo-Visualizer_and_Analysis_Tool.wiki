@@ -14,7 +14,11 @@ This software can be used by any interested user to perform statistical operatio
 
 ### 4.2 Functions
 The front desk module handles various tabs: 
-* Create RGB image
+* Create RGB image : this tab allows to input RGB bands and get the output scene. Each time the user select this tab, he can select new band files. <br> Input : 3 _tif files_ (red, green, blue)<br>
+Output : 1 tif file 
+There are three buttons to input red, green and blue band files.
+
+* _Show Image_ button to view the scene for RGB input. This automatically saves the scene(tif file) in the working directory. This saved file can be used for further processing like mosaic. 
 * Mosaic & Histogram
 * Compute Indices
 * Classification
