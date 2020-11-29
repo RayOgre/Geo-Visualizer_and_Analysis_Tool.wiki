@@ -22,14 +22,35 @@ This software can be used by any interested user to perform statistical operatio
 
 ### 4.2 Functions
 The front desk module handles various tabs: 
-* Create RGB image : this tab allows to input RGB bands and get the output scene. Each time the user select this tab, he can select new band files. <br> Input : 3 _tif files_ (red, green, blue)<br>
-Output : 1 tif file 
+* <b>Create RGB image</b> : this tab allows to input RGB bands and get the output scene. Each time the user select this tab, he can select new band files. <br> Input : 3 _tif files_ (red, green, blue)<br>
+Output : 1 tif file <br>
 There are three buttons to input red, green and blue band files.<br>
 _Show Image_ button to view the scene for RGB input. This automatically saves the scene(tif file) in the working directory. This saved file can be used for further processing like mosaic. 
-* Mosaic & Histogram
-* Compute Indices
-* Classification
-* Clip Mosaic :The Clip Mosaic tab allows to clip the mosaic image.<br>
+
+* <b>Mosaic & Histogram</b><br>
+This tab allows to create mosaic from multiple scenes and to create histogram for all selected bands for pixels values.<br>
+#### <b>Mosaic : </b>
+Input : multiple _tif files_ (scenes)<br>
+Output : 1 tif file (mosaic)
+
+> 1. Use _Select scene_ button to add a new file into mosaic. The user can repeat this to add any number of files. <br>
+> 2. Select required mosaicing option from the dropdown - first/last/min/max. <br>
+> 3. Use _CREATE MOSAIC_ button to create the mosaic from the scenes already added, using the selected option. This mosaic will be visible in the window.
+
+#### <b>Histogram : </b>
+> 1. select _select histogram_ button multiple times to select all bands for histogram.<br>
+> 2. select _View Histogram_ button to see the histogram for pixel values for each band. 
+
+* <b>Compute Indices</b>
+
+* <b>Classification</b>
+This tab classify the mosaic image using Kmeans segmentation.<br>
+> 1. _Enter number of cluster_ to select number of colours into which an image will be segmented using Kmeans.<br>
+> 2. select _Choose Image_ to select any mosaic image for Kmeans segmentation.<br>
+> 3. select _Create Segmentation_ to create an image segmented into entered number of clusters using Kmeans.
+
+
+* <b>Clip Mosaic</b> :The Clip Mosaic tab allows to clip the mosaic image.<br>
 Input : mosaic_tif file <br>
 Output : 1 tif file (mosaic)
 > 1. Use _Select mosaic_ button to add a new mosaic file.<br>
