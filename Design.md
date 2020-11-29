@@ -10,9 +10,9 @@ The application helps the user create RGB scene and mosaic from satellite imager
 
 ## Design
 
-The window has 2 tabs : Input and Process
+The window has 4 tabs : Create RGB image, Mosaic & Histogram, Compute Indices, Classification and Clip Mosaic
 
-<b>Input </b>
+<b> Create RGB image </b>
 The input tab allows to input RGB bands and get the output scene. Each time the user select the input tab, he can select new band files. 
 
 Input : 3 _tif files_ (red, green, blue)<br>
@@ -21,7 +21,7 @@ Output : 1 tif file
 * There are three buttons to input red, green and blue band files.
 * _Show Image_ button to view the scene for RGB input. This automatically saves the scene(tif file) in the working directory. This saved file can be used for further processing like mosaic. 
 
-<b>Process</b>
+<b>Mosaic & Histogram</b>
 The process tab allows to create mosaic from multiple scenes.
 
 Input : multiple _tif files_ (scenes)<br>
@@ -31,7 +31,7 @@ Output : 1 tif file (mosaic)
 * Select required mosaicing option from the dropdown - first/last/min/max
 * Use _CREATE MOSAIC_ button to create the mosaic from the scenes already added, using the selected option. This mosaic will be visible in the window.
 
-<b>Clipping</b>
+<b>Clip Mosaic</b>
 The Clip Mosaic tab allows to clip the mosaic image.
 
 Input : mosaic_tif file <br>
